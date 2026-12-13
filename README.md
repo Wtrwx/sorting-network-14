@@ -6,7 +6,19 @@ This is a result about a specified family. Whether an arbitrary 14-input sorting
 
 **中文摘要**　固定 p009 的四层共 26 个比较器后，任意深度的后缀至少还要 25 门。公开的 51 门网络达到该下界。这个结论只适用于指定前缀，不依赖 13 路最优值。
 
-## Verify the result offline
+## Additional results
+
+| Result | Scope | Reproduce |
+|---|---|---|
+| [First effective contact](docs/extensions.md) | A lower bound for extending a fixed sorting core. A three-wire example separates extension costs 3 and 2. Direct checks cover 226 seven-wire projections. | `make small` |
+| [Extension experiments](docs/extensions.md#finite-experiments) | Both directions excluded for 62,887 samples of size 45 and 42,357 of size 46 on 13 wires. These are finite samples. | `make samples` |
+| [Three cross-group comparisons](docs/three-ports.md) | At least 51 gates with seven untouched input pairs, both extreme path lengths bounded by four, and exactly three cross-group gates after the pairs. A first-time constraint excludes all pairings of the enumerated sides. | `make ports` |
+
+The additional experiments use Python 3.10+, Make, gzip and C++20 with unsigned 128-bit integers. Leave assertions enabled. The two structural methods can be reproduced independently of the p009 certificate.
+
+**其他结果**　[首次有效接触递推](docs/extensions.md)用小规模投影排除固定核心的极值路径扩展。13 路实验只覆盖给出的样本。[三次跨组比较的排除](docs/three-ports.md)适用于七个原始首比对、两种极值路径长度均不超过 4、首比后恰有三次跨组比较的网络。单侧程序要求对面的单标记首次可用时刻全部相同，自身却至少有两种时刻，导致任何配对都不成立。
+
+## Verify p009 offline
 
 From the repository root with Python 3.10 or later, run both commands. Only the standard library is needed.
 

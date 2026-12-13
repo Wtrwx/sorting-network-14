@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite this repository and include the commit identifier used for verification."
+type: software
+title: "Sorting networks on 14 inputs: a certificate for p009 and structural lower bounds"
+authors:
+  - name: "Wtrwx"
+    website: "https://github.com/Wtrwx"
+repository-code: "https://github.com/Wtrwx/sorting-network-14"
+abstract: >-
+  A replayable computer-assisted proof that the 26-comparator prefix p009
+  requires 25 more comparators, a lower bound on extending fixed sorting
+  cores, and an enumeration for the three-crossing case with seven input
+  pairs and extreme paths of length at most four.
+keywords:
+  - sorting networks
+  - lower bounds
+  - computer-assisted proofs
