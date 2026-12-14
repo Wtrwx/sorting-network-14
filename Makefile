@@ -47,3 +47,28 @@ four-ports-examples:
 	$(PYTHON) four-ports/candidates.py
 four-ports-rebuild:
 	CXX="$(CXX)" $(PYTHON) four-ports/rebuild.py
+
+.PHONY: packing six-pairs six-pairs-check
+packing:
+	$(PYTHON) packing/check.py
+
+SP = six-pairs
+SD = build/six-pairs
+SH = $(SP)/suture.hpp $(SP)/many.hpp $(SP)/single.hpp net.hpp
+$(SD):
+	mkdir -p $@
+$(SD)/minimal: $(SP)/minimal.cpp small-sorters/cost.hpp net.hpp | $(SD)
+	$(CXX) $(CXXFLAGS) $< -o $@
+$(SD)/boxes: $(SP)/boxes.cpp $(SP)/splice.hpp $(SP)/cut.cpp net.hpp | $(SD)
+	$(CXX) $(CXXFLAGS) -DSORTMIN $< -o $@
+$(SD)/cover: $(SP)/cover.cpp $(SP)/critical.cpp $(SH) | $(SD)
+	$(CXX) $(CXXFLAGS) $< -o $@
+$(SD)/lift: $(SP)/fiber.cpp $(SP)/fiber.hpp $(SH) | $(SD)
+	$(CXX) $(CXXFLAGS) -DRESTRICT_EARLY -DVERIFY_EVERY_PAIRING $< -o $@
+$(SD)/ordered: $(SP)/fiber.cpp $(SP)/fiber.hpp $(SP)/order.inc $(SH) | $(SD)
+	$(CXX) $(CXXFLAGS) -DRESTRICT_EARLY -DVERIFY_EVERY_PAIRING -DORDERED $< -o $@
+six-pairs: $(SD)/minimal $(SD)/boxes $(SD)/cover $(SD)/ordered
+	$(PYTHON) packing/check.py 7 8
+	$(PYTHON) $(SP)/check.py
+six-pairs-check: $(SD)/ordered $(SD)/lift
+	$(PYTHON) $(SP)/check.py --terminal

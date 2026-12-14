@@ -4,16 +4,22 @@
 
 **Four crossings, 18 + 21 excluded.** Suppose seven disjoint comparisons pair previously untouched inputs. Every minimum and maximum path has length at most four, neither extreme tree has a unary visit, and exactly four comparisons cross between groups after the pairs. Then 18 internal comparators on one side force at least 22 on the other, for a total of at least 51. See the [proof and replay instructions](docs/four-ports.md) or the [detailed Chinese account](four-ports/README.md).
 
-Both results concern specified families. Whether an arbitrary 14-input sorting network can use 50 comparators remains open in this work. Neither proof assumes an optimum for 13 inputs.
+**Six fresh pairs, 19 + 19 excluded.** If exactly six pairs compare untouched inputs, both extreme path lengths are bounded by four and both eight-wire projections use 19 gates, at least 51 gates are needed in total. The [computation](six-pairs/README.md) uses single-mark responses and a common set of contacts for both projections. The two terminal checks agree on all 30 surviving skeletons.
+
+These results concern specified families. Whether an arbitrary 14-input sorting network can use 50 comparators remains open in this work. None of these proofs assumes an optimum for 13 inputs.
 
 **中文摘要**　固定 p009 的四层共 26 个比较器后，任意深度的后缀至少还要 25 门。公开的 51 门网络达到该下界。这个结论只适用于指定前缀，不依赖 13 路最优值。
 
 **[四次跨组比较的受限下界](four-ports/README.md)**　若 14 路网络有七个原始首比对，所有极值路径长度均不超过 4，两棵极值树均无单支接触，首比后恰有四次跨组比较，且一侧有 18 个组内门，则另一侧至少需要 22 门，总计至少 51 门。独立核验覆盖全部 5,040 种标签配对。全局最优性和 19＋20 分支仍待解决。
 
+**[六个首比对的受限下界](six-pairs/README.md)**　若恰有六个首比对，极值路径均长至多 4，且两个八路投影各有 19 门，则总计至少需要 51 门。矩形覆盖和首次有效接触的次序约束可用于其他规模。
+
 ## Additional results
 
 | Result | Scope | Reproduce |
 |---|---|---|
+| [Six fresh pairs](six-pairs/README.md) | Rebuild all minimum eight-wire arms and their interleavings. Check all remaining skeletons with and without the first-contact order filter. | `make six-pairs six-pairs-check` |
+| [Disjoint certificates](packing/README.md) | Integer potentials and an equality-case obstruction. The seven-wire calculation verifies 7,262 transitions and 176 multisets of types. | `make packing` |
 | [First effective contact](docs/extensions.md) | A lower bound for extending a fixed sorting core. A three-wire example separates extension costs 3 and 2. Direct checks cover 226 seven-wire projections. | `make small` |
 | [Extension experiments](docs/extensions.md#finite-experiments) | Both directions excluded for 62,887 samples of size 45 and 42,357 of size 46 on 13 wires. These are finite samples. | `make samples` |
 | [Three cross-group comparisons](docs/three-ports.md) | At least 51 gates with seven untouched input pairs, both extreme path lengths bounded by four, and exactly three cross-group gates after the pairs. A first-time constraint excludes all pairings of the enumerated sides. | `make ports` |

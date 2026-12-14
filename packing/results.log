@@ -1,0 +1,13 @@
+3 types 8 rules 13 tight 11 value 3 bound 3
+4 types 19 rules 162 tight 70 value 5 bound 5
+5 types 32 rules 627 tight 105 value 17/2 bound 9
+6 types 61 rules 3271 tight 274 value 45/4 bound 12
+  equality state counts 1 1 3 9 13 19 20 17 17 19 19 18 12 8 0 total 176
+7 types 84 rules 7262 tight 78 value 15 bound 16
+8 types 131 rules 21532 tight 389 value 73/4 bound 19
+9 types 177 rules 45610 tight 443 value 451/20 bound 23
+10 types 246 rules 100385 tight 77 value 266612901/10000001 bound 27
+11 types 291 rules 152477 tight 15157 value 63/2 bound 32
+12 types 421 rules 372861 tight 181 value 353257523/10000001 bound 36
+13 types 480 rules 517623 tight 126 value 3973573755/100000001 bound 40
+14 types 593 rules 854806 tight 160 value 261226747/5882353 bound 45
