@@ -1,0 +1,18 @@
+Root file verified ed2ad57bcdbb7c6758126bdbbc9455dd91eedbca71e7dd494786fb4c2ebcdb47
+leaves 4615136 causal 173225
+Left enumeration verified 2d09089099ca2173609b88aad28b70cc7f4cba60568778afa3eaa5ec4df05d54
+matrices 120 distinct queries 319
+25000 records, 152932 games
+50000 records, 247392 games
+75000 records, 304648 games
+100000 records, 389391 games
+125000 records, 535442 games
+150000 records, 544351 games
+records 173225 logs 22938 roots 275 early 519 valid_pairs 20663663 games 549671 refined 2882 unresolved 0
+Partition 4 checked 55 roots
+Partition 2 checked 55 roots
+Partition 1 checked 55 roots
+Partition 3 checked 55 roots
+Partition 0 checked 55 roots
+All 275 roots excluded in 348546485 states
+Excluded 50-comparator sorters with 14 inputs, seven initial pairs, no unary contacts, extreme height <= 4, four crossings, 18 + 21 internal gates.

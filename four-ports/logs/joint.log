@@ -1,0 +1,84 @@
+tested 9395 depth 0 matchings 120 N 50 best 299 valid 0 right [(0,2),(2,-1),(0,2),(1,4),(1,3),(4,5),(5,-1),(4,5),(0,4),(2,5),(5,-1),(3,5),(0,3),(0,1),(4,5),(5,-1),(2,4),(2,3),(4,5)]
+conflict 9395 x 53 y 48 eliminated_tables 114
+conflict 9395 x 48 y 15 eliminated_tables 6
+tested 9395 depth 1 matchings 114 N 50 best 146 valid 0 right [(0,4),(4,-1),(1,5),(1,3),(2,5),(5,-1),(0,5),(2,4),(0,2),(4,5),(5,-1),(3,5),(0,3),(0,1),(4,5),(5,-1),(2,4),(2,3),(4,5)]
+conflict 9395 x 53 y 36 eliminated_tables 108
+conflict 9395 x 7 y 7 eliminated_tables 6
+tested 9395 depth 2 matchings 108 N 50 best 146 valid 0 right [(1,5),(0,5),(1,3),(2,4),(4,-1),(5,-1),(0,4),(2,5),(0,2),(4,5),(5,-1),(3,5),(0,3),(0,1),(4,5),(5,-1),(2,4),(2,3),(4,5)]
+conflict 9395 x 53 y 33 eliminated_tables 102
+conflict 9395 x 7 y 7 eliminated_tables 6
+exclude 9395 1528262 102
+exclude 9395 1300226 6
+exclude 9395 1298396 6
+exclude 9395 1009623 6
+SUMMARY 9395 UNSAT candidates 3 checks 247726080 best 146 calls 7 states 10316586
+tested 12207 depth 0 matchings 120 N 50 best 227 valid 0 right [(0,5),(1,4),(1,3),(2,4),(4,-1),(5,-1),(0,2),(4,5),(0,4),(2,5),(5,-1),(3,5),(0,3),(0,1),(2,5),(5,-1),(2,4),(2,3),(4,5)]
+conflict 12207 x 20 y 23 eliminated_tables 114
+conflict 12207 x 3 y 3 eliminated_tables 6
+exclude 12207 2779518 114
+exclude 12207 2048123 6
+SUMMARY 12207 UNSAT candidates 1 checks 82575360 best 227 calls 3 states 7220365
+tested 15414 depth 0 matchings 120 N 50 best 245 valid 0 right [(0,2),(2,-1),(1,4),(1,3),(4,5),(5,-1),(0,4),(2,5),(0,2),(4,5),(5,-1),(3,5),(0,3),(0,1),(4,5),(5,-1),(2,4),(2,3),(4,5)]
+conflict 15414 x 23 y 5 eliminated_tables 114
+conflict 15414 x 48 y 15 eliminated_tables 6
+exclude 15414 1981811 114
+exclude 15414 1213824 6
+SUMMARY 15414 UNSAT candidates 1 checks 82575360 best 245 calls 3 states 4093234
+tested 18593 depth 0 matchings 120 N 50 best 189 valid 0 right [(0,5),(1,4),(1,3),(2,4),(4,-1),(5,-1),(0,2),(4,5),(0,4),(2,5),(5,-1),(3,5),(0,3),(0,1),(2,5),(5,-1),(2,4),(2,3),(4,5)]
+conflict 18593 x 23 y 20 eliminated_tables 114
+conflict 18593 x 3 y 3 eliminated_tables 6
+tested 18593 depth 1 matchings 114 N 50 best 189 valid 0 right [(1,4),(0,4),(4,-1),(1,3),(2,5),(5,-1),(0,2),(4,5),(0,4),(2,5),(5,-1),(3,5),(0,3),(0,1),(2,5),(5,-1),(2,4),(2,3),(4,5)]
+conflict 18593 x 23 y 17 eliminated_tables 108
+conflict 18593 x 3 y 6 eliminated_tables 6
+exclude 18593 2243520 108
+exclude 18593 2280734 6
+exclude 18593 2283182 6
+SUMMARY 18593 UNSAT candidates 2 checks 165150720 best 189 calls 5 states 11837404
+tested 49428 depth 0 matchings 42 N 50 best 299 valid 0 right [(0,2),(1,4),(1,3),(4,5),(5,-1),(2,-1),(0,2),(4,5),(0,4),(2,5),(5,-1),(3,5),(0,3),(0,1),(4,5),(5,-1),(2,4),(2,3),(4,5)]
+conflict 49428 x 53 y 48 eliminated_tables 36
+conflict 49428 x 48 y 15 eliminated_tables 6
+tested 49428 depth 1 matchings 36 N 50 best 146 valid 0 right [(0,4),(1,5),(1,3),(2,5),(5,-1),(4,-1),(0,5),(2,4),(0,2),(4,5),(5,-1),(3,5),(0,3),(0,1),(4,5),(5,-1),(2,4),(2,3),(4,5)]
+conflict 49428 x 53 y 36 eliminated_tables 30
+conflict 49428 x 7 y 7 eliminated_tables 6
+tested 49428 depth 2 matchings 30 N 50 best 146 valid 0 right [(1,5),(0,5),(5,-1),(1,3),(2,4),(4,-1),(0,4),(2,5),(0,2),(4,5),(5,-1),(3,5),(0,3),(0,1),(4,5),(5,-1),(2,4),(2,3),(4,5)]
+conflict 49428 x 56 y 32 eliminated_tables 24
+conflict 49428 x 7 y 7 eliminated_tables 6
+exclude 49428 1657677 24
+exclude 49428 1397549 6
+exclude 49428 1396482 6
+exclude 49428 996953 6
+SUMMARY 49428 UNSAT candidates 3 checks 247726080 best 146 calls 7 states 14902585
+tested 82098 depth 0 matchings 18 N 50 best 194 valid 0 right [(0,2),(1,4),(1,3),(4,5),(5,-1),(2,-1),(0,4),(2,5),(0,2),(4,5),(5,-1),(3,5),(0,3),(0,1),(4,5),(5,-1),(2,4),(2,3),(4,5)]
+conflict 82098 x 36 y 23 eliminated_tables 16
+conflict 82098 x 3 y 3 eliminated_tables 2
+tested 82098 depth 1 matchings 16 N 50 best 141 valid 0 right [(0,2),(1,5),(1,3),(4,5),(5,-1),(2,-1),(0,4),(2,5),(0,2),(4,5),(5,-1),(3,5),(0,3),(0,1),(4,5),(5,-1),(2,4),(2,3),(4,5)]
+conflict 82098 x 4 y 35 eliminated_tables 13
+conflict 82098 x 3 y 3 eliminated_tables 3
+exclude 82098 4092073 13
+exclude 82098 939471 3
+exclude 82098 1097329 2
+SUMMARY 82098 UNSAT candidates 2 checks 165150720 best 141 calls 5 states 8730459
+tested 104189 depth 0 matchings 42 N 50 best 256 valid 0 right [(0,2),(1,5),(1,3),(4,5),(5,-1),(2,-1),(0,2),(4,5),(0,4),(2,5),(5,-1),(3,5),(0,3),(0,1),(4,5),(5,-1),(2,4),(2,3),(4,5)]
+conflict 104189 x 53 y 48 eliminated_tables 36
+conflict 104189 x 48 y 15 eliminated_tables 6
+tested 104189 depth 1 matchings 36 N 50 best 200 valid 0 right [(0,4),(1,5),(1,3),(2,5),(5,-1),(4,-1),(0,2),(4,5),(0,4),(2,5),(5,-1),(3,5),(0,3),(0,1),(2,5),(5,-1),(2,4),(2,3),(4,5)]
+conflict 104189 x 53 y 36 eliminated_tables 30
+conflict 104189 x 16 y 35 eliminated_tables 6
+tested 104189 depth 2 matchings 30 N 50 best 200 valid 0 right [(1,5),(0,5),(5,-1),(0,5),(1,3),(2,4),(4,-1),(2,4),(0,2),(4,5),(5,-1),(3,5),(0,3),(0,1),(2,5),(5,-1),(2,4),(2,3),(4,5)]
+conflict 104189 x 6 y 5 eliminated_tables 24
+conflict 104189 x 17 y 39 eliminated_tables 6
+exclude 104189 2384242 24
+exclude 104189 2101794 6
+exclude 104189 581832 6
+exclude 104189 575919 6
+SUMMARY 104189 UNSAT candidates 3 checks 247726080 best 200 calls 7 states 11016458
+tested 107156 depth 0 matchings 42 N 50 best 282 valid 0 right [(0,2),(1,4),(1,3),(4,5),(5,-1),(2,-1),(0,2),(4,5),(0,4),(2,5),(5,-1),(3,5),(0,3),(0,1),(4,5),(5,-1),(2,4),(2,3),(4,5)]
+conflict 107156 x 20 y 23 eliminated_tables 38
+conflict 107156 x 3 y 3 eliminated_tables 4
+tested 107156 depth 1 matchings 38 N 50 best 233 valid 0 right [(0,2),(1,5),(1,3),(4,5),(5,-1),(2,-1),(0,2),(4,5),(0,4),(2,5),(5,-1),(3,5),(0,3),(0,1),(4,5),(5,-1),(2,4),(2,3),(4,5)]
+conflict 107156 x 20 y 39 eliminated_tables 32
+conflict 107156 x 39 y 5 eliminated_tables 6
+exclude 107156 4703601 32
+exclude 107156 1232689 6
+exclude 107156 1723798 4
+SUMMARY 107156 UNSAT candidates 2 checks 165150720 best 233 calls 5 states 12403034

@@ -1,0 +1,3 @@
+# Preserve the SHA-256 input and byte-for-byte replay comparisons.
+roots.txt text eol=lf
+logs/* text eol=lf

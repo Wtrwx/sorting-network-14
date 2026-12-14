@@ -1,11 +1,12 @@
 CXX ?= c++
 CXXFLAGS ?= -std=c++20 -O3
 PYTHON ?= python3
+JOBS ?= 1
 B = build
 D = build/ports
 PORT_HEADERS = ports/state.hpp ports/feasibility.hpp ports/generator.hpp net.hpp
 
-.PHONY: check p009 small samples ports
+.PHONY: check p009 small samples ports four-ports four-ports-examples four-ports-rebuild
 check: p009 small
 p009:
 	$(PYTHON) verify.py 14 seeds/14_51_10.txt
@@ -38,3 +39,11 @@ ports: $(D)/pure $(D)/extra $(D)/prices
 	$(PYTHON) ports/check_first_port.py
 	cat $(D)/pure_?? $(D)/extra_?? | $(D)/prices >$(D)/escape3
 	test ! -s $(D)/escape3
+
+four-ports:
+	CXX="$(CXX)" $(PYTHON) four-ports/verify.py -j $(JOBS)
+four-ports-examples:
+	$(PYTHON) four-ports/rank.py
+	$(PYTHON) four-ports/candidates.py
+four-ports-rebuild:
+	CXX="$(CXX)" $(PYTHON) four-ports/rebuild.py

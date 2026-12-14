@@ -1,0 +1,8 @@
+line 6 right eager size 65 pairings 5040 exact_rows 82575360 tables 120 valid_networks 5040 best_errors 0 error_sum 0
+line 6 right pad size 50 pairings 5040 exact_rows 82575360 tables 120 valid_networks 0 best_errors 1937 error_sum 11962416
+line 1 right eager size 65 pairings 5040 exact_rows 82575360 tables 120 valid_networks 0 best_errors 18 error_sum 90720
+line 1 right pad size 50 pairings 5040 exact_rows 82575360 tables 120 valid_networks 0 best_errors 2693 error_sum 15135216
+line 61000 right eager size 65 pairings 5040 exact_rows 82575360 tables 120 valid_networks 5040 best_errors 0 error_sum 0
+line 61000 right pad size 50 pairings 5040 exact_rows 82575360 tables 120 valid_networks 0 best_errors 9586 error_sum 49102176
+line 105000 right eager size 65 pairings 5040 exact_rows 82575360 tables 120 valid_networks 5040 best_errors 0 error_sum 0
+line 105000 right pad size 50 pairings 5040 exact_rows 82575360 tables 120 valid_networks 0 best_errors 8878 error_sum 44809056

@@ -1,0 +1,34 @@
+exclude 6 136973 120
+SUMMARY 6 UNSAT candidates 0 checks 0 best -1 calls 1 states 136973
+exclude 123 67081 120
+SUMMARY 123 UNSAT candidates 0 checks 0 best -1 calls 1 states 67081
+SUMMARY 1649 UNSAT candidates 0 checks 0 best -1 calls 0 states 0
+SUMMARY 1664 UNSAT candidates 0 checks 0 best -1 calls 0 states 0
+SUMMARY 1667 UNSAT candidates 0 checks 0 best -1 calls 0 states 0
+SUMMARY 1675 UNSAT candidates 0 checks 0 best -1 calls 0 states 0
+SUMMARY 1678 UNSAT candidates 0 checks 0 best -1 calls 0 states 0
+SUMMARY 1690 UNSAT candidates 0 checks 0 best -1 calls 0 states 0
+SUMMARY 1694 UNSAT candidates 0 checks 0 best -1 calls 0 states 0
+SUMMARY 1701 UNSAT candidates 0 checks 0 best -1 calls 0 states 0
+SUMMARY 1738 UNSAT candidates 0 checks 0 best -1 calls 0 states 0
+SUMMARY 1740 UNSAT candidates 0 checks 0 best -1 calls 0 states 0
+SUMMARY 1742 UNSAT candidates 0 checks 0 best -1 calls 0 states 0
+SUMMARY 1746 UNSAT candidates 0 checks 0 best -1 calls 0 states 0
+SUMMARY 1752 UNSAT candidates 0 checks 0 best -1 calls 0 states 0
+SUMMARY 1760 UNSAT candidates 0 checks 0 best -1 calls 0 states 0
+SUMMARY 1769 UNSAT candidates 0 checks 0 best -1 calls 0 states 0
+SUMMARY 1775 UNSAT candidates 0 checks 0 best -1 calls 0 states 0
+SUMMARY 1782 UNSAT candidates 0 checks 0 best -1 calls 0 states 0
+SUMMARY 1786 UNSAT candidates 0 checks 0 best -1 calls 0 states 0
+SUMMARY 1790 UNSAT candidates 0 checks 0 best -1 calls 0 states 0
+SUMMARY 1792 UNSAT candidates 0 checks 0 best -1 calls 0 states 0
+exclude 1872 18499 4
+SUMMARY 1872 UNSAT candidates 0 checks 0 best -1 calls 1 states 18499
+exclude 23456 23406 120
+SUMMARY 23456 UNSAT candidates 0 checks 0 best -1 calls 1 states 23406
+exclude 61000 93307 120
+SUMMARY 61000 UNSAT candidates 0 checks 0 best -1 calls 1 states 93307
+exclude 105000 55282 120
+SUMMARY 105000 UNSAT candidates 0 checks 0 best -1 calls 1 states 55282
+exclude 160000 118316 120
+SUMMARY 160000 UNSAT candidates 0 checks 0 best -1 calls 1 states 118316

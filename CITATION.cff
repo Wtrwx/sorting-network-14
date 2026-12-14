@@ -9,8 +9,10 @@ repository-code: "https://github.com/Wtrwx/sorting-network-14"
 abstract: >-
   A replayable computer-assisted proof that the 26-comparator prefix p009
   requires 25 more comparators, a lower bound on extending fixed sorting
-  cores, and an enumeration for the three-crossing case with seven input
-  pairs and extreme paths of length at most four.
+  cores, and an overlap bound for runs with deletions. Under seven initial
+  pairs and extreme paths of length at most four, the repository excludes
+  50 comparators for three crossings and for the four-crossing case with
+  no unary visits and an 18 + 21 split of internal comparators.
 keywords:
   - sorting networks
   - lower bounds
